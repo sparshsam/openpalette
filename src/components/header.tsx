@@ -16,12 +16,24 @@ export function Header() {
     <>
       <header className="sticky top-0 z-50 bg-[var(--bg-base)]/95 backdrop-blur-md">
         <div className="mx-auto flex items-center justify-between max-w-7xl px-6 pr-14 h-14">
-          {/* Logo */}
+          {/* Brand — icon + OPEN/Palette stacked */}
           <Link
             href={isLanding ? "/" : "/studio"}
-            className="text-lg font-bold text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors"
+            className="flex items-center gap-2.5 group shrink-0"
           >
-            OpenPalette
+            <img
+              src="/icons/openpalette-icon-header.png"
+              alt=""
+              className="size-8 sm:size-9 rounded-lg shrink-0"
+            />
+            <div className="flex flex-col leading-none">
+              <span className="text-[10px] sm:text-[11px] font-bold tracking-[0.05em] uppercase text-[var(--text-muted)]">
+                OPEN
+              </span>
+              <span className="text-sm sm:text-base font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                Palette
+              </span>
+            </div>
           </Link>
 
           {/* Nav */}
