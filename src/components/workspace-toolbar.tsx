@@ -18,8 +18,8 @@ export const WorkspaceToolbar = memo(function WorkspaceToolbar() {
   const pickerTargetRef = useRef<string | null>(null);
 
   return (
-    <div className="sticky bottom-0 z-30 bg-[var(--bg-base)]/95 backdrop-blur-md border-t border-[var(--border-default)]">
-      <div className="flex items-center gap-1.5 sm:gap-2 px-2 sm:px-4 py-2 overflow-x-auto max-w-full">
+    <div className="sticky top-14 sm:sticky sm:bottom-0 sm:top-auto z-30 bg-[var(--bg-base)]/95 backdrop-blur-md border-b sm:border-t border-[var(--border-default)]">
+      <div className="flex items-center gap-1 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 overflow-x-auto max-w-full scrollbar-none">
         {/* Palette preview strip — tap swatch to edit color */}
         <div className="flex rounded-lg overflow-hidden h-8 border border-default shrink-0 min-w-[80px] max-w-[160px] flex-1">
           {ws.paletteHex.map((hex, i) => (
@@ -137,16 +137,16 @@ export const WorkspaceToolbar = memo(function WorkspaceToolbar() {
         </button>
       </div>
 
-      {/* Inspector popup */}
+      {/* Inspector popup — top on mobile, bottom on desktop */}
       {showInspector && (
-        <div className="absolute bottom-full left-0 mb-2 rounded-2xl border border-default bg-[var(--bg-surface)] shadow-xl p-4 max-h-[85vh] overflow-y-auto">
+        <div className="absolute top-full sm:bottom-full sm:top-auto left-0 mt-1 sm:mb-2 rounded-2xl border border-default bg-[var(--bg-surface)] shadow-xl p-4 max-h-[85vh] overflow-y-auto">
           <PaletteInspector />
         </div>
       )}
 
       {/* History popup */}
       {showHistory && (
-        <div className="absolute bottom-full left-4 mb-2 rounded-2xl border border-default bg-[var(--bg-surface)] shadow-xl p-4 min-w-[220px] max-h-[300px] overflow-y-auto">
+        <div className="absolute top-full sm:bottom-full sm:top-auto left-4 mt-1 sm:mb-2 rounded-2xl border border-default bg-[var(--bg-surface)] shadow-xl p-4 min-w-[220px] max-h-[300px] overflow-y-auto">
           <p className="text-xs font-bold uppercase tracking-wider text-muted mb-2">Recently Generated</p>
           {ws.recentlyGenerated.length === 0 ? (
             <p className="text-xs text-muted">No saved palettes yet.</p>
@@ -179,7 +179,7 @@ export const WorkspaceToolbar = memo(function WorkspaceToolbar() {
 
       {/* Snapshots popup */}
       {showSnapshots && (
-        <div className="absolute bottom-full left-4 mb-2 rounded-2xl border border-default bg-[var(--bg-surface)] shadow-xl p-4 min-w-[240px] max-h-[50vh] overflow-y-auto">
+        <div className="absolute top-full sm:bottom-full sm:top-auto left-4 mt-1 sm:mb-2 rounded-2xl border border-default bg-[var(--bg-surface)] shadow-xl p-4 min-w-[240px] max-h-[50vh] overflow-y-auto">
           <p className="text-xs font-bold uppercase tracking-wider text-muted mb-2">Workspace Snapshots</p>
           {/* Save new */}
           <div className="flex gap-1 mb-2">

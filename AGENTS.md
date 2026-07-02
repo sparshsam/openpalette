@@ -40,7 +40,7 @@ Palette         Individual product   → this repository
 - **Light mode:** `#f9f9f9` bg, `#111111` text
 - **Dark mode:** `#0f0f0f` bg, `#f5f5f5` text
 - **License:** MIT
-- **Current release:** `v0.9.9`
+- **Current release:** `v0.9.10`
 - **Dev server port:** `1997`
 
 ## Architecture (IMPORTANT — Changed in v0.9.0)
@@ -111,17 +111,17 @@ npm run test:e2e     # Playwright E2E (43 tests)
 - `src/lib/palette/health-score.ts` — 8-dimension health engine, visual analytics
 - All computations memoized via `useMemo` in the inspector
 
-## Mile Marker — v0.9.9
+## Mile Marker — v0.9.10
 
 | Field | Value |
 |-------|-------|
-| Version | `v0.9.9` — About Page Overhaul |
+| Version | `v0.9.10` — Mobile Studio UX Polish |
 | Date | 2026-07-02 |
 | Commit | `<current>` — clean on `main` |
 | E2E tests | 43 (Playwright, 8 spec files) |
 | Unit tests | 13/13 pass |
 | Lint | 0 errors, 0 warnings |
-| Known state | Landing page at `/`, workspace at `/studio`, editorial About page with Kovina mention |
+| Known state | WorkspaceToolbar moved to top on mobile (sticky top-14), bottom on desktop (sticky bottom-0). Tab nav overflow fixed (removed fixed w-[26rem]). Global overflow-x-hidden guard. All 10 tab sections consistently check mounted. StudioSwatches overflow-x-hidden. Explore section overflow-x-hidden. |
 
 ## Do Not Add
 

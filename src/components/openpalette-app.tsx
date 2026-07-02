@@ -167,7 +167,7 @@ export function OpenPaletteApp() {
         className="shrink-0 size-10 sm:size-7 flex items-center justify-center rounded-full text-sm text-secondary hover:text-[var(--accent)] hover:bg-[var(--surface)] transition disabled:opacity-20"
         aria-label="Scroll tabs left">◀</button>
       <div ref={navRef}
-        className="flex gap-0.5 p-1 rounded-full bg-[var(--bg-surface)] border border-[var(--border-default)] shadow-sm overflow-x-auto scroll-smooth no-scrollbar w-[26rem] sm:w-[28rem] max-w-[calc(100vw-7rem)]">
+        className="flex gap-0.5 p-1 rounded-full bg-[var(--bg-surface)] border border-[var(--border-default)] shadow-sm overflow-x-auto scroll-smooth no-scrollbar max-w-[calc(100vw-6rem)]">
         {tabs.map((t) => (
           <button key={t.id} className={`rounded-full px-4 py-2 text-sm font-semibold whitespace-nowrap transition-all ${
             mounted && activeTab === t.id
@@ -180,6 +180,7 @@ export function OpenPaletteApp() {
         className="shrink-0 size-10 sm:size-7 flex items-center justify-center rounded-full text-sm text-secondary hover:text-[var(--accent)] hover:bg-[var(--surface)] transition disabled:opacity-20"
         aria-label="Scroll tabs right">▶</button>
     </nav>
+    {mounted && <WorkspaceToolbar />}
     {/* Conditional rendering — suppresses hydration mismatch at each wrapper */}
     {mounted && activeTab === "studio" && <div suppressHydrationWarning><ErrorBoundary name="Studio"><StudioSection /></ErrorBoundary></div>}
     {mounted && activeTab === "explore" && <div suppressHydrationWarning><ErrorBoundary name="Explore"><ExploreSection /></ErrorBoundary></div>}
@@ -189,10 +190,9 @@ export function OpenPaletteApp() {
     {mounted && activeTab === "colors" && <div suppressHydrationWarning><ErrorBoundary name="Colors"><ColorsSection /></ErrorBoundary></div>}
     {mounted && activeTab === "tokens" && <div suppressHydrationWarning><ErrorBoundary name="Tokens"><TokensSection /></ErrorBoundary></div>}
     {mounted && activeTab === "gradient" && <div suppressHydrationWarning><ErrorBoundary name="Gradient"><GradientSection /></ErrorBoundary></div>}
-    {activeTab === "accessibility" && <div suppressHydrationWarning><ErrorBoundary name="Accessibility"><AccessibilitySection /></ErrorBoundary></div>}
-    {activeTab === "settings" && <div suppressHydrationWarning><SettingsSection /></div>}
+    {mounted && activeTab === "accessibility" && <div suppressHydrationWarning><ErrorBoundary name="Accessibility"><AccessibilitySection /></ErrorBoundary></div>}
+    {mounted && activeTab === "settings" && <div suppressHydrationWarning><SettingsSection /></div>}
     {!mounted && <div suppressHydrationWarning />}
-    {mounted && <WorkspaceToolbar />}
     {showCommand && <CommandPalette onClose={() => setShowCommand(false)} />}
     {showShortcuts && <KeyboardShortcutsComponent onClose={() => setShowShortcuts(false)} />}
   </div>;

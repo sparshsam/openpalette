@@ -83,7 +83,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head />
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col overflow-x-hidden">
         <ThemeProvider>
           <Header />
           <main className="flex-1 w-full" suppressHydrationWarning>{children}</main>

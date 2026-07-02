@@ -57,7 +57,7 @@ export function StudioSwatches({ palette, blindMode }: Props) {
   }
 
   return (
-    <div className="-mx-4 sm:-mx-6 lg:-mx-8 relative">
+    <div className="-mx-4 sm:-mx-6 lg:-mx-8 max-w-screen overflow-x-hidden">
       <div ref={dropRef} className="flex flex-row" style={{ minHeight: "calc(100vh - 14rem)" }}>
         {palette.colors.map((color, idx) => {
           const nh = normalizeHex(color.hex) ?? "#111827";

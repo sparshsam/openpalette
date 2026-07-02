@@ -21,6 +21,7 @@ export function Header() {
             href={isLanding ? "/" : "/studio"}
             className="flex items-center gap-1.5 group shrink-0"
           >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/icons/openpalette-icon-header.png"
               alt=""
