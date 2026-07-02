@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="mx-auto max-w-3xl px-6 py-20 sm:py-24 space-y-16 sm:space-y-20 flex flex-col min-h-full">
+    <div className="mx-auto max-w-3xl px-6 py-20 sm:py-24 flex flex-col h-full gap-16 sm:gap-20">
 
       {/* ─── Hero ─── */}
       <section className="space-y-4">
