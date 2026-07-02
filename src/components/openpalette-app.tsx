@@ -180,7 +180,8 @@ export function OpenPaletteApp() {
         className="shrink-0 size-10 sm:size-7 flex items-center justify-center rounded-full text-sm text-secondary hover:text-[var(--accent)] hover:bg-[var(--surface)] transition disabled:opacity-20"
         aria-label="Scroll tabs right">▶</button>
     </nav>
-    {mounted && <WorkspaceToolbar />}
+    {/* Mobile toolbar at top */}
+    {mounted && <div className="sm:hidden"><WorkspaceToolbar /></div>}
     {/* Conditional rendering — suppresses hydration mismatch at each wrapper */}
     {mounted && activeTab === "studio" && <div suppressHydrationWarning><ErrorBoundary name="Studio"><StudioSection /></ErrorBoundary></div>}
     {mounted && activeTab === "explore" && <div suppressHydrationWarning><ErrorBoundary name="Explore"><ExploreSection /></ErrorBoundary></div>}
@@ -193,6 +194,8 @@ export function OpenPaletteApp() {
     {mounted && activeTab === "accessibility" && <div suppressHydrationWarning><ErrorBoundary name="Accessibility"><AccessibilitySection /></ErrorBoundary></div>}
     {mounted && activeTab === "settings" && <div suppressHydrationWarning><SettingsSection /></div>}
     {!mounted && <div suppressHydrationWarning />}
+    {/* Desktop toolbar at bottom */}
+    {mounted && <div className="hidden sm:block"><WorkspaceToolbar /></div>}
     {showCommand && <CommandPalette onClose={() => setShowCommand(false)} />}
     {showShortcuts && <KeyboardShortcutsComponent onClose={() => setShowShortcuts(false)} />}
   </div>;
