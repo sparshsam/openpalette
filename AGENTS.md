@@ -8,6 +8,28 @@ This version has breaking changes. APIs, conventions, and file structure may dif
 
 `AGENTS.md` is the canonical instruction file for OpenPalette. All coding agents should follow this file before any secondary tool-specific notes.
 
+## Ecosystem & Branding Hierarchy
+
+OpenPalette belongs to the **Kovina ecosystem** and the **Open Product Family**. Before making any branding or UI changes, understand the hierarchy:
+
+```
+KOVINA          Parent ecosystem     → github.com/sparshsam/kovina/standards/
+  ↓
+OPEN            Product family       → github.com/sparshsam/kovina/assets/branding/open/
+  ↓
+Palette         Individual product   → this repository
+```
+
+**Key rules for agents:**
+- Kovina standards are authoritative. OpenPalette inherits them — never fork or duplicate.
+- **OPEN has no icon** — typography only, no symbol, no badge, no monogram.
+- The application icon belongs exclusively to OpenPalette (the product), not to OPEN.
+- Never merge the icon into the typography lockup.
+- The header lockup is: `[paint palette icon] OPEN / Palette` (stacked, icon on left).
+- Never redesign branding without explicit instruction.
+- See [docs/BRANDING.md](docs/BRANDING.md) for product-specific branding.
+- See [CLAUDE.md](CLAUDE.md) for branding rules specific to code-generating sessions.
+
 ## Product Identity
 
 - **Visible name:** OpenPalette

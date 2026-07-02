@@ -5,6 +5,9 @@
   <p>
     <em>A local-first, open-source color studio.</em>
   </p>
+  <p>
+    <strong>OPEN</strong> <em>Palette</em> — part of the <a href="https://www.kovina.org"><strong>Kovina</strong></a> ecosystem.
+  </p>
 
   <p>
     A palette machine for designers and developers. Generate harmonies, edit channels, extract from images, preview surfaces, validate accessibility, and export tokens — all in your browser.
@@ -57,6 +60,7 @@
 
 - [Live demo](https://palette.kovina.org)
 - [Architecture](docs/architecture.md)
+- [Branding](docs/BRANDING.md)
 - [Design System](docs/design-system.md)
 - [Product Spec](docs/product-spec.md)
 - [Performance Notes](docs/performance.md)
@@ -72,6 +76,15 @@ OpenPalette is a practical color platform for designers, developers, and builder
 The app is intentionally local-first. Palettes, collections, history, imports, exports, gradients, and image extraction run in the browser and persist with `localStorage`.
 
 It is also intentionally original. OpenPalette does not copy Coolors branding, assets, product language, or visual identity.
+
+## Branding
+
+OpenPalette uses the **OPEN + Palette** lockup — part of the [Open Product Family](https://github.com/sparshsam/kovina/assets/branding/open/BRAND_GUIDELINES.md) within the [Kovina ecosystem](https://www.kovina.org).
+
+- **OPEN** is typography only — no icon, no symbol, no badge.
+- The application icon belongs exclusively to OpenPalette (the product).
+- Branding follows the [Kovina Brand Guidelines](https://github.com/sparshsam/kovina/standards/BRAND_GUIDELINES.md) and [Open Product Family Brand Guidelines](https://github.com/sparshsam/kovina/assets/branding/open/BRAND_GUIDELINES.md).
+- See [docs/BRANDING.md](docs/BRANDING.md) for product-specific branding documentation.
 
 ## Features
 
@@ -250,12 +263,9 @@ See [docs/performance.md](docs/performance.md) and [docs/testing.md](docs/testin
 
 ## Ecosystem Role
 
-OpenPalette is a **local-first design-tool** in the Sparsh Sam ecosystem. It fills the role of lightweight, browser-native color infrastructure — complementary to:
+OpenPalette is an [**Open Product Family**](https://github.com/sparshsam/kovina/assets/branding/open/BRAND_GUIDELINES.md) application within the [**Kovina ecosystem**](https://www.kovina.org). It fills the role of lightweight, browser-native color infrastructure.
 
-- **Chess by Sparsh** — local-first casual gaming (color palette inspiration for UI themes).
-- **OpenScrabble** — local-first word gaming (shares the local-first, no-account design philosophy).
-
-All three repos demonstrate a commitment to privacy-respecting, open-source tooling that runs entirely in the browser without backends, accounts, or telemetry.
+Kovina ecosystem standards are canonical. OpenPalette inherits them rather than redefining them:
 
 ## Workflow
 

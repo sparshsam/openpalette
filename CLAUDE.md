@@ -36,6 +36,35 @@ npm run test         # Vitest run
 npm run test:e2e     # Playwright E2E (43 tests)
 ```
 
+## Branding Architecture
+
+This repository is part of the Kovina ecosystem. **Never redesign branding without explicit instruction.**
+
+### Hierarchy
+
+```
+KOVINA          Parent ecosystem     → kovina.org/standards/KOVINA_MANIFESTO.md
+  ↓
+OPEN            Product family       → kovina.org/standards/BRAND_GUIDELINES.md
+  ↓
+Palette         Individual product   → docs/BRANDING.md
+```
+
+### Key Rules
+
+- **OPEN has no icon.** No symbol, no badge, no monogram. Typography only.
+- The application icon belongs only to OpenPalette, never to OPEN.
+- Do not merge the icon into the typography lockup.
+- Do not create a combined logo mark.
+- The header lockup is: `[icon] OPEN / Palette` (stacked, icon on left).
+- Never redesign the header lockup without explicit instruction.
+- Kovina standards are authoritative. OpenPalette inherits them.
+- Always follow Kovina standards first, then product-specific rules.
+- Preserve branding consistency across all UI.
+- The accent color `#ff66c4` is OpenPalette-specific and distinguishes it from other Open family apps.
+
+See [docs/BRANDING.md](docs/BRANDING.md) for complete product-specific branding documentation.
+
 ## Architecture Constraints
 
 1. **Local-first.** All data in browser (localStorage). No backend, no database.
