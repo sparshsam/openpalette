@@ -171,7 +171,7 @@ export default function AboutPage() {
 
       {/* ─── Footer ─── */}
       <footer className="border-t border-[var(--border-default)] mt-auto">
-        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--text-muted)]" style={{ maxWidth: "48rem", marginLeft: "auto", marginRight: "auto" }}>
+        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--text-muted)]">
           <p>OpenPalette — MIT License</p>
           <div className="flex items-center gap-5">
             <Link href="/about" className="hover:text-[var(--accent)] transition">About</Link>
