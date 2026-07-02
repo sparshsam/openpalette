@@ -14,7 +14,9 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="mx-auto max-w-3xl px-6 py-20 sm:py-24 flex flex-col h-full gap-16 sm:gap-20">
+    <div className="flex flex-col min-h-screen">
+
+      <div className="flex-1 mx-auto max-w-3xl px-6 py-20 sm:py-24 w-full gap-16 sm:gap-20 flex flex-col">
 
       {/* ─── Hero ─── */}
       <section className="space-y-4">
@@ -169,8 +171,10 @@ export default function AboutPage() {
         </div>
       </section>
 
+      </div>
+
       {/* ─── Footer ─── */}
-      <footer className="border-t border-[var(--border-default)] mt-auto">
+      <footer className="border-t border-[var(--border-default)]">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--text-muted)]">
           <p>OpenPalette — MIT License</p>
           <div className="flex items-center gap-5">
