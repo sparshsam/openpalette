@@ -137,7 +137,7 @@ export function LandingPage() {
   }, []);
 
   return (
-    <div className="flex flex-col" suppressHydrationWarning>
+    <div className="flex flex-col">
 
       {/* ═══════ TOAST ═══════ */}
       {toast && (

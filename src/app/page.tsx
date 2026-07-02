@@ -49,7 +49,9 @@ export default function Home() {
   return (
     <>
       <HashRedirect />
-      <LandingPage />
+      <div suppressHydrationWarning>
+        <LandingPage />
+      </div>
     </>
   );
 }
