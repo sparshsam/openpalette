@@ -19,7 +19,7 @@ export const WorkspaceToolbar = memo(function WorkspaceToolbar() {
 
   return (
     <div className="sticky top-14 sm:sticky sm:bottom-0 sm:top-auto z-30 bg-[var(--bg-base)]/95 backdrop-blur-md border-b sm:border-t border-[var(--border-default)]">
-      <div className="flex items-center gap-1 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 overflow-x-auto max-w-full scrollbar-none">
+      <div className="flex items-center gap-1 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 overflow-x-auto max-w-full no-scrollbar">
         {/* Palette preview strip — tap swatch to edit color */}
         <div className="flex rounded-lg overflow-hidden h-8 border border-default shrink-0 min-w-[80px] max-w-[160px] flex-1">
           {ws.paletteHex.map((hex, i) => (

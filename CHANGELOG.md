@@ -2,6 +2,43 @@
 
 All notable changes to OpenPalette will be documented in this file.
 
+## v0.9.11 — Final Website + PWA Release Readiness Audit
+
+### Code Cleanup
+- Fixed broken CSS class: `scrollbar-none` → `no-scrollbar` in WorkspaceToolbar
+- Removed stale v0.9.8 mile marker from CLAUDE.md
+- Cleaned up release history in CLAUDE.md (added v0.9.7–v0.9.11)
+- Updated all version references to v0.9.11
+
+### Verification
+- All routes: `/`, `/studio`, `/about`, `/privacy`, `/terms` — all build and render
+- Legacy hash redirects (`/#explore` → `/studio#explore`) working
+- PWA manifest icons all confirmed present and correctly sized
+- All metadata titles and descriptions verified
+- Reduced-motion media query present in globals.css
+- No console.log/debug statements found
+- All internal links verified
+- No broken icon references
+- Lint, typecheck, build, test all passing
+
+## v0.9.10 — Mobile Studio UX Polish
+
+### Mobile Toolbar
+- WorkspaceToolbar moved from bottom to top on mobile (sticky top-14)
+- Desktop remains sticky bottom-0
+- Popup panels flip direction accordingly
+- Reduced padding on mobile
+
+### Overflow Fixes
+- Tab nav: removed fixed `w-[26rem]` causing horizontal overflow on small screens
+- All 10 tab sections now consistently check `mounted` state
+- Global `overflow-x-hidden` guard on body
+- StudioSwatches and Explore section overflow guards
+
+## v0.9.9 — About Page Overhaul, Landing Polish, Icon Pipeline
+
+(see AGENTS.md and commits for full v0.9.9 changelog)
+
 ## v0.9.8 — Performance & Optimization
 
 ### Dynamic Imports (Lazy Loading)

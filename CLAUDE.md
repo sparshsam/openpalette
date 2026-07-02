@@ -4,7 +4,7 @@
 
 A local-first, open-source color studio — a palette machine for designers and developers. Built with Next.js 16 + TypeScript + Tailwind CSS v4. No backend, no accounts, no tracking. Deployed at https://palette.kovina.org.
 
-**Current version:** v0.9.10 — Mobile Studio UX Polish
+**Current version:** v0.9.11 — Final Website + PWA Release Readiness Audit
 
 ## Brand Identity
 
@@ -189,8 +189,11 @@ Shortcuts only fire when no input/textarea is focused.
 
 ## Release History
 
-- v0.9.8 — Performance & Optimization (lazy loading, memoization, bundle)
-- v0.9.7 — Testing & Reliability (Playwright E2E tests, 43 tests, bug fixes)
+- v0.9.11 — Final Website + PWA Release Readiness Audit (version bump, scrollbar fix, route verification)
+- v0.9.10 — Mobile Studio UX Polish (toolbar repositioned, overflow fixes, section consistency)
+- v0.9.9 — About Page Overhaul + Landing Polish + Icon Pipeline
+- v0.9.8 — Landing Experience + Landing Page Interaction Polish
+- v0.9.7 — Studio and Toolbar Polish (color editors, icons, explore, tokens, a11y)
 - v0.9.6 — Palette Intelligence (naming, tags, summary, quality, variations)
 - v0.9.5 — Legal Pages + Tokens Polish (terms-of-service, author fixes, dashboard polish)
 - v0.9.4 — Release Candidate Hardening (focus rings, error boundary, SEO, docs)
@@ -198,13 +201,6 @@ Shortcuts only fire when no input/textarea is focused.
 - v0.9.2 — Design System & Export Intelligence (tokens, 11 exports, design preview)
 - v0.9.1 — Workspace Intelligence (health score, recommendations, snapshots, compare)
 - v0.9.0 — Workspace Foundation (shared state, unified toolbar, global shortcuts)
-
-## Mile Marker — v0.9.8
-
-**Date:** 2026-06-30
-**Version:** v0.9.8 — Performance & Optimization
-**Working tree:** clean on `main`
-**All checks:** lint ✓ typecheck ✓ build ✓ test ✓
 **Notable since v0.9.6:**
 - 43 Playwright E2E tests covering all 10 tabs
 - Dynamic imports for all sections + lazy-loaded dialogs (~80% bundle reduction)
