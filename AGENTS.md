@@ -40,7 +40,7 @@ Palette         Individual product   → this repository
 - **Light mode:** `#f9f9f9` bg, `#111111` text
 - **Dark mode:** `#0f0f0f` bg, `#f5f5f5` text
 - **License:** MIT
-- **Current release:** `v0.9.11`
+- **Current release:** `v1.0.0`
 - **Dev server port:** `1997`
 
 ## Architecture (IMPORTANT — Changed in v0.9.0)
@@ -111,17 +111,17 @@ npm run test:e2e     # Playwright E2E (43 tests)
 - `src/lib/palette/health-score.ts` — 8-dimension health engine, visual analytics
 - All computations memoized via `useMemo` in the inspector
 
-## Mile Marker — v0.9.11
+## Mile Marker — v1.0.0
 
 | Field | Value |
 |-------|-------|
-| Version | `v0.9.11` — Final Website + PWA Release Readiness Audit |
+| Version | `v1.0.0` — First Stable Release |
 | Date | 2026-07-02 |
 | Commit | `<current>` — clean on `main` |
 | E2E tests | 43 (Playwright, 8 spec files) |
 | Unit tests | 13/13 pass |
 | Lint | 0 errors, 0 warnings |
-| Known state | All routes verified (/ /studio /about /privacy /terms). PWA manifest complete. Icons all confirmed. Legacy hash redirects working. scrollbar-none → no-scrollbar fixed. Version bumped to 0.9.11. Reduced-motion media query present. |
+| Known state | First stable release. All routes, PWA, metadata, icons, and workspace verified. Landing page, about page, privacy, terms all complete. Studio workspace with 10 tabs, shared palette, accessibility tools, token generation, exports. Mobile responsive. Dark/light theme. Branding follows Kovina Open Product Family standards. |
 
 ## Do Not Add
 

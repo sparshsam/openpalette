@@ -4,7 +4,7 @@
 
 A local-first, open-source color studio — a palette machine for designers and developers. Built with Next.js 16 + TypeScript + Tailwind CSS v4. No backend, no accounts, no tracking. Deployed at https://palette.kovina.org.
 
-**Current version:** v0.9.11 — Final Website + PWA Release Readiness Audit
+**Current version:** v1.0.0 — First Stable Release
 
 ## Brand Identity
 
@@ -189,7 +189,8 @@ Shortcuts only fire when no input/textarea is focused.
 
 ## Release History
 
-- v0.9.11 — Final Website + PWA Release Readiness Audit (version bump, scrollbar fix, route verification)
+- v1.0.0 — First Stable Release (project reaches v1.0.0)
+- v0.9.11 — Final Website + PWA Release Readiness Audit
 - v0.9.10 — Mobile Studio UX Polish (toolbar repositioned, overflow fixes, section consistency)
 - v0.9.9 — About Page Overhaul + Landing Polish + Icon Pipeline
 - v0.9.8 — Landing Experience + Landing Page Interaction Polish

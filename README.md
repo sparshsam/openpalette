@@ -18,7 +18,7 @@
   </p>
 
   <p>
-    <strong>Version:</strong> v0.9.4 (Release Candidate) · <a href="https://palette.kovina.org"><strong>palette.kovina.org</strong></a>
+    <strong>Version:</strong> v1.0.0 · <a href="https://palette.kovina.org"><strong>palette.kovina.org</strong></a>
   </p>
 
   <p>

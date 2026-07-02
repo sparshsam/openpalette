@@ -2,6 +2,29 @@
 
 All notable changes to OpenPalette will be documented in this file.
 
+## v1.0.0 — First Stable Release
+
+OpenPalette has reached its first stable release. This marks the project's transition from active development to a maintained stable state.
+
+### Release Summary
+- 11 release cycles since v0.9.0
+- Complete color workspace with 10 integrated tools
+- Local-first architecture — everything runs in the browser
+- 320 curated explore palettes
+- 11 export formats (CSS, Tailwind, JSON, SCSS, Android XML, iOS Swift, and more)
+- Full WCAG accessibility tooling
+- PWA-ready with complete icon pipeline across all platforms
+- Dark/light theme
+- Mobile responsive
+- Landing page, about page, privacy policy, terms of service
+- Kovina Open Product Family branding
+- MIT licensed
+
+### Since v0.9.11
+- Version bumped to v1.0.0
+- All documentation updated for stable release
+- Final code cleanup and verification
+
 ## v0.9.11 — Final Website + PWA Release Readiness Audit
 
 ### Code Cleanup
