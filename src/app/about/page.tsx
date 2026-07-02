@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import pkg from "../../../package.json";
 
 export const metadata: Metadata = {
   title: "About — OpenPalette",
@@ -12,8 +11,6 @@ export const metadata: Metadata = {
       "An open-source, local-first color workspace. No accounts, no tracking, no cloud.",
   },
 };
-
-const VERSION = pkg.version;
 
 export default function AboutPage() {
   return (
@@ -172,14 +169,18 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ─── 7. Version & Colophon ─── */}
-      <section className="border-t border-[var(--border-default)] pt-8 flex flex-wrap items-center justify-between gap-4 text-xs text-[var(--text-muted)]">
-        <span>v{VERSION} · MIT License</span>
-        <div className="flex items-center gap-4">
-          <Link href="/" className="hover:text-[var(--accent)] transition">Home</Link>
-          <a href="https://github.com/sparshsam/openpalette" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)] transition">GitHub</a>
+      {/* ─── Footer ─── */}
+      <footer className="border-t border-[var(--border-default)]">
+        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--text-muted)]" style={{ maxWidth: "48rem", marginLeft: "auto", marginRight: "auto" }}>
+          <p>OpenPalette — MIT License</p>
+          <div className="flex items-center gap-5">
+            <Link href="/about" className="hover:text-[var(--accent)] transition">About</Link>
+            <Link href="/privacy" className="hover:text-[var(--accent)] transition">Privacy</Link>
+            <Link href="/terms" className="hover:text-[var(--accent)] transition">Terms</Link>
+            <a href="https://github.com/sparshsam/openpalette" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)] transition">GitHub</a>
+          </div>
         </div>
-      </section>
+      </footer>
 
     </div>
   );
