@@ -19,18 +19,18 @@ export function Header() {
           {/* Brand — icon + OPEN/Palette stacked */}
           <Link
             href={isLanding ? "/" : "/studio"}
-            className="flex items-center gap-2.5 group shrink-0"
+            className="flex items-center gap-1.5 group shrink-0"
           >
             <img
               src="/icons/openpalette-icon-header.png"
               alt=""
-              className="size-8 sm:size-9 rounded-lg shrink-0"
+              className="size-7 sm:size-8 rounded-lg shrink-0"
             />
-            <div className="flex flex-col leading-none">
-              <span className="text-[10px] sm:text-[11px] font-bold tracking-[0.05em] uppercase text-[var(--text-muted)]">
+            <div className="flex flex-col leading-tight">
+              <span className="text-[10px] sm:text-[10px] font-bold tracking-[0.06em] uppercase text-[var(--text-muted)] opacity-50">
                 OPEN
               </span>
-              <span className="text-sm sm:text-base font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+              <span className="text-sm sm:text-[15px] font-medium text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors -mt-0.5">
                 Palette
               </span>
             </div>
