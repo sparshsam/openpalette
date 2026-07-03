@@ -2,16 +2,13 @@
   <img src="assets/branding/icon.png" alt="OpenPalette" width="72">
 </p>
 
-<div align="center">
-  <br />
+<h1 align="center" style="font-size: 2.75rem; font-weight: 700; letter-spacing: -0.02em; margin: 0.5rem 0 0.25rem;">
+  OpenPalette
+</h1>
 
-  <h1>OpenPalette</h1>
-  <p>
-    <em>A local-first, open-source color studio.</em>
-  </p>
-  <p>
-    <strong>OPEN</strong> <em>Palette</em> — part of the <a href="https://www.kovina.org"><strong>Kovina</strong></a> ecosystem.
-  </p>
+<p align="center" style="font-size: 1.2rem; color: #666; margin: 0 0 0.5rem;">
+  A local-first, open-source color studio. <strong>OPEN</strong> <em>Palette</em> — part of the <a href="https://www.kovina.org"><strong>Kovina</strong></a> ecosystem.
+</p>
 
   <p>
     A palette machine for designers and developers. Generate harmonies, edit channels, extract from images, preview surfaces, validate accessibility, and export tokens — all in your browser.
