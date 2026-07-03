@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/branding/icon.png" alt="OpenPalette" width="72">
+</p>
+
 <div align="center">
   <br />
 
