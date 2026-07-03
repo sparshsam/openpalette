@@ -189,6 +189,27 @@ Shortcuts only fire when no input/textarea is focused.
 
 ## Release History
 
+### 2026-07-03 — Icon Generation Session
+
+Complete icon pipeline generated from `openpalette_light_mode.png` + `openpalette_dark_mode.png` master sources (Lanczos resampling). **345 total assets** across all platforms:
+
+- **230 light assets** across 10 directories (Windows, MSIX, Android, iOS, macOS, Web, PWA, Social, GitHub, Header)
+- **115 dark assets** (Windows ICO, MSIX, Android, iOS, macOS, Social, GitHub)
+- **Windows ICO** — Multi-size `.ico` (light + dark)
+- **MSIX Store** — 11 asset types (Square44x44Logo, Square71x71Logo, Square89x89Logo, Square107x107Logo, Square142x142Logo, Square150x150Logo, Square284x284Logo, Square310x310Logo, Wide310x150Logo, StoreLogo, SplashScreen) at 5 scales each (100%, 125%, 150%, 200%, 400%)
+- **Android** — mipmap launcher icons (mdpi–xxxhdpi), adaptive icon foreground, Play Store icon
+- **iOS** — AppIcon.appiconset (all required sizes: 20, 29, 40, 60, 76, 83.5 @1x–3x + 1024)
+- **macOS** — AppIcon.iconset (16, 32, 128, 256, 512 @1x and @2x)
+- **Web favicons** — `favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`, `favicon-48x48.png` (light + dark)
+- **PWA icons** — 192px and 512px (standard + maskable, light + dark)
+- **Apple touch icons** — 152px, 167px, standard (light + dark)
+- **Social** — OG image (1200x630, light + dark), GitHub avatar 256px
+- **Header icon** — `openpalette-icon-header.png` in public/icons/
+- **Branding master** — `assets/branding/icon.png` (72px, used in README header)
+- **README header** — Updated with centered app icon from generated branding asset
+
+Platform source files stored in `assets/icons/` and `public/icons/` per platform conventions.
+
 - v1.0.0 — First Stable Release (project reaches v1.0.0)
 - v0.9.11 — Final Website + PWA Release Readiness Audit
 - v0.9.10 — Mobile Studio UX Polish (toolbar repositioned, overflow fixes, section consistency)

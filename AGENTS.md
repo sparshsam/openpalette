@@ -111,6 +111,30 @@ npm run test:e2e     # Playwright E2E (43 tests)
 - `src/lib/palette/health-score.ts` — 8-dimension health engine, visual analytics
 - All computations memoized via `useMemo` in the inspector
 
+## Session Log
+
+### 2026-07-03 — Icon Generation
+
+**Type:** Infrastructure / Assets
+**Source masters:** `openpalette_light_mode.png`, `openpalette_dark_mode.png` processed via Lanczos resampling
+
+**Assets generated (345 total across all platforms):**
+- **230 light** + **115 dark** platform-specific assets
+- **Windows ICO:** Multi-size `.ico` (light + dark) at `assets/icons/`
+- **MSIX Store:** 11 asset types (Square44x44Logo, Square71x71Logo, Square89x89Logo, Square107x107Logo, Square142x142Logo, Square150x150Logo, Square284x284Logo, Square310x310Logo, Wide310x150Logo, StoreLogo, SplashScreen) at 5 scales each (100%–400%), light + dark
+- **Android:** mipmap launcher icons (mdpi–xxxhdpi), adaptive icon foreground, Play Store icon (dark)
+- **iOS:** AppIcon.appiconset — all required sizes (20, 29, 40, 60, 76, 83.5 @1x–3x + 1024) (dark)
+- **macOS:** AppIcon.iconset — 16, 32, 128, 256, 512 @1x and @2x (dark)
+- **Web favicons:** `favicon.ico`, favicon-16/32/48 PNGs in `public/icons/` (light + dark)
+- **PWA icons:** 192px and 512px, standard + maskable, light + dark
+- **Apple touch icons:** 152px, 167px, standard (light + dark)
+- **Social:** OG image (1200x630, light + dark), GitHub avatar 256px (dark)
+- **Header icon:** `public/icons/openpalette-icon-header.png`
+- **Branding master:** `assets/branding/icon.png` (72px, used in README header)
+- **README:** Header updated with centered app icon
+
+**Notes:** No code changes. v1.0.0 stable release unaffected. Branch protection requires PR for any further changes.
+
 ## Mile Marker — v1.0.0
 
 | Field | Value |
