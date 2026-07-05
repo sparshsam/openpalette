@@ -123,6 +123,15 @@ npm run test:e2e     # Playwright E2E (43 tests)
 | Lint | 0 errors, 0 warnings |
 | Known state | First stable release. All routes, PWA, metadata, icons, and workspace verified. Landing page, about page, privacy, terms all complete. Studio workspace with 10 tabs, shared palette, accessibility tools, token generation, exports. Mobile responsive. Dark/light theme. Branding follows Kovina Open Product Family standards. |
 
+## Privacy & Legal
+
+- **Privacy policy:** palette.kovina.org/privacy
+- **Terms of service:** palette.kovina.org/terms
+- **Standard:** Kovina Privacy & Terms Standard applies
+- **Last updated:** July 4, 2026
+- **Contact:** sparshsam@gmail.com, GitHub issues
+- **License:** MIT (github.com/sparshsam/openpalette/blob/main/LICENSE)
+
 ## Do Not Add
 
 Accounts, payments, ads, tracking, backend services, external APIs, Coolors branding/assets.

@@ -187,6 +187,15 @@ Shortcuts only fire when no input/textarea is focused.
 - `bounce-press:active` — subtle press animation
 - `skeleton` — shimmer loading animation
 
+## Privacy & Legal
+
+- **Privacy policy:** palette.kovina.org/privacy
+- **Terms of service:** palette.kovina.org/terms
+- **Standard:** Kovina Privacy & Terms Standard applies
+- **Last updated:** July 4, 2026
+- **Contact:** sparshsam@gmail.com, GitHub issues
+- **License:** MIT (github.com/sparshsam/openpalette/blob/main/LICENSE)
+
 ## Release History
 
 - v1.0.0 — First Stable Release (project reaches v1.0.0)
